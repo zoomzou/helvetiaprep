@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelvetiaPrep — Datenschutzerklärung (nDSG / LPD)</title>
+  <style>
+    :root { --crimson: #D52B1E; --slate: #1E293B; --muted: #64748B; --bg: #F8FAFC; --card: #FFFFFF; --border: #E2E8F0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--slate); line-height: 1.65; }
+    header { background: var(--slate); color: #fff; padding: 22px 20px; border-bottom: 4px solid var(--crimson); }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .topbar a { color: #fff; text-decoration: none; font-weight: 700; }
+    .lang-switch button { border: 1px solid rgba(255,255,255,0.45); background: transparent; color: #fff; padding: 6px 14px; border-radius: 999px; font-weight: 600; cursor: pointer; }
+    .lang-switch button.active { background: #fff; color: var(--slate); }
+    main { padding: 28px 0 48px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-bottom: 18px; }
+    h1 { font-size: 1.65rem; margin: 10px 0 4px; }
+    h2 { font-size: 1.15rem; margin-top: 22px; color: var(--crimson); }
+    .hidden { display: none; }
+    .note { background: #FEF2F2; border-left: 4px solid var(--crimson); padding: 12px 14px; border-radius: 6px; font-size: 0.94rem; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 20px; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <a href="index.html">&larr; HelvetiaPrep</a>
+      <div class="lang-switch">
+        <button id="btn-de" class="active" onclick="setLang('de')">Deutsch (CH)</button>
+        <button id="btn-fr" onclick="setLang('fr')">Français (CH)</button>
+      </div>
+    </div>
+    <div class="container">
+      <div data-lang="de">
+        <h1>Datenschutzerklärung (nDSG / SR 235.1)</h1>
+        <div>Stand: November 2026 • Gilt für die iOS-App HelvetiaPrep</div>
+      </div>
+      <div data-lang="fr" class="hidden">
+        <h1>Politique de confidentialité (LPD / RS 235.1)</h1>
+        <div>Mise à jour : novembre 2026 • Applicable à l'application iOS HelvetiaPrep</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- DEUTSCH (CH) -->
+    <article class="card" data-lang="de">
+      <h2>1. Verantwortliche Stelle &amp; Grundsatz der Datensparsamkeit</h2>
+      <p>HelvetiaPrep wird als unabhängige Prüfungs-App gemäss dem revidierten Schweizer Bundesgesetz über den Datenschutz (DSG, SR 235.1) betrieben. Es werden keine Werbe-SDKs, Tracking-Pixel oder Drittanbieter-Analytics eingesetzt.</p>
+      <p><strong>Kontakt / Herausgeber:</strong><br>
+      HelvetiaPrep (Unabhängiges Lernprojekt)<br>
+      E-Mail: <a href="mailto:support@helvetiaprep.ch">support@helvetiaprep.ch</a></p>
+
+      <h2>2. Lokale Lern- &amp; Prüfungsdaten auf Ihrem Gerät</h2>
+      <p>Sie benötigen für HelvetiaPrep kein Benutzerkonto. Ihr Lernfortschritt, SM-2-Wiederholungsintervalle, schriftliche Prüfungsergebnisse und Ihre 48h-Vorbereitungsnotizen (inklusive importierter PDF-Texte) werden ausschliesslich verschlüsselt/geschützt lokal auf Ihrem iPhone oder iPad gespeichert.</p>
+
+      <h2>3. In-App-Käufe &amp; Apple StoreKit 2</h2>
+      <p>Zahlungen für Einmalkäufe und das optionale monatliche Sprint-Abo werden ausschliesslich über Apple StoreKit 2 abgewickelt. HelvetiaPrep erhält zu keinem Zeitpunkt Ihre Kreditkarten- oder Zahlungsdaten. Zur Verhinderung von Mehrfachnutzung kostenloser Probekontingente und zur Kaufverifikation werden kryptografische Apple StoreKit-Transaktionssignaturen (JWS) sowie anonyme Apple App-Attest-Schlüsselhashes verarbeitet.</p>
+
+      <h2>4. Live-Voice AI-Sprachprüfer (Profil Leben) &amp; Mikrofon</h2>
+      <p>Die Funktion «Profil Leben Fachgespräch» erfordert nur dann Zugriff auf Mikrofon und Spracherkennung, wenn Sie aktiv eine mündliche Prüfung starten:</p>
+      <ul>
+        <li><strong>Offline-Modus:</strong> Sprachsynthese und -erkennung erfolgen über die integrierten Apple-Systemdienste auf Ihrem Gerät.</li>
+        <li><strong>Live-Voice AI-Modus:</strong> Während einer aktiven Live-Prüfungsrunde werden Ihre gesprochenen oder getippten Prüfungsantworten in Echtzeit über eine TLS-verschlüsselte Verbindung an den Prüfungsserver (und den konfigurierten KI-Sprachmodellanbieter zur Dialogsteuerung und 5D-Auswertung) übermittelt. Audio-Streams werden nicht zur Erstellung von Nutzerprofilen aufbewahrt.</li>
+      </ul>
+      <div class="note">
+        <strong>Wichtiger Hinweis (DSG Art. 5 / besonders schützenswerte Personendaten):</strong> Geben Sie in Ihren Übungsnotizen oder mündlichen Antworten niemals echte Kundennamen, AHV-Nummern, Policennummern oder reale Gesundheitsdiagnosen ein. Arbeiten Sie ausschliesslich mit den fiktiven Falldossiers der App.
+      </div>
+
+      <h2>5. Ihre Rechte (Art. 25 ff. DSG)</h2>
+      <p>Sie können sämtliche lokal gespeicherten Lernstände, Prüfungsrapporte und Notizen jederzeit unter <em>Einstellungen &rarr; Lokalen Lernstand zurücksetzen</em> unwiderruflich löschen. Für Auskunfts- oder Löschungsanfragen zu serverseitigen Transaktions-Hashes wenden Sie sich bitte an die oben genannte E-Mail-Adresse unter Angabe Ihrer anonymisierten App-Store-Transaktions-ID.</p>
+    </article>
+
+    <!-- FRANÇAIS (CH) -->
+    <article class="card hidden" data-lang="fr">
+      <h2>1. Responsable du traitement &amp; minimisation des données</h2>
+      <p>HelvetiaPrep est exploitée conformément à la Loi fédérale suisse sur la protection des données révisée (LPD, RS 235.1). L'application n'intègre aucun SDK publicitaire, aucun traceur comportemental ni aucune régie d'analyse tierce.</p>
+      <p><strong>Contact / Éditeur :</strong><br>
+      HelvetiaPrep (Projet éducatif indépendant)<br>
+      E-mail : <a href="mailto:support@helvetiaprep.ch">support@helvetiaprep.ch</a></p>
+
+      <h2>2. Stockage local sur votre appareil</h2>
+      <p>Aucun compte utilisateur n'est requis. Votre progression SM-2, vos résultats aux examens blancs écrits ainsi que vos notes de préparation 48h (y compris les textes PDF importés) sont enregistrés uniquement en local sur votre iPhone ou iPad.</p>
+
+      <h2>3. Achats intégrés &amp; Apple StoreKit 2</h2>
+      <p>Les achats uniques et l'abonnement mensuel facultatif Pass Sprint passent exclusivement par Apple StoreKit 2. HelvetiaPrep n'a jamais accès à vos coordonnées bancaires. Pour valider les droits d'accès et protéger le quota d'essai gratuit, seules des signatures cryptographiques StoreKit 2 (JWS) et une empreinte anonyme Apple App Attest sont vérifiées.</p>
+
+      <h2>4. Expert oral Live-Voice (Profil Vie) &amp; microphone</h2>
+      <p>L'accès au microphone et à la reconnaissance vocale n'est utilisé que lorsque vous lancez activement une simulation d'entretien oral :</p>
+      <ul>
+        <li><strong>Mode hors ligne :</strong> la synthèse et la reconnaissance vocales s'appuient sur les services système Apple intégrés à votre appareil.</li>
+        <li><strong>Mode Live-Voice IA :</strong> pendant une session orale active, vos réponses dictées ou saisies transitent en temps réel via une connexion chiffrée (TLS) vers le serveur d'examen et le fournisseur de modèle linguistique configuré afin de conduire l'entretien et d'établir le rapport 5 dimensions. Les flux audio ne sont pas conservés à des fins de profilage.</li>
+      </ul>
+      <div class="note">
+        <strong>Avertissement important (LPD Art. 5 / données sensibles) :</strong> n'introduisez jamais de vrais noms de clients, numéros AVS, numéros de police ou données médicales réelles dans vos notes ou vos réponses orales. Travaillez exclusivement avec les dossiers fictifs de l'application.
+      </div>
+
+      <h2>5. Vos droits (Art. 25 ss LPD)</h2>
+      <p>Vous pouvez supprimer intégralement et immédiatement toutes vos données locales depuis <em>Réglages &rarr; Réinitialiser les données locales</em>. Pour toute demande d'accès ou d'effacement concernant un journal de transaction anonymisé, veuillez nous contacter par e-mail.</p>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 HelvetiaPrep • <a href="index.html">Home</a> • <a href="support.html">Support</a>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang === 'fr' ? 'fr-CH' : 'de-CH';
+      document.getElementById('btn-de').classList.toggle('active', lang === 'de');
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.querySelectorAll('[data-lang]').forEach(function(el) {
+        el.classList.toggle('hidden', el.getAttribute('data-lang') !== lang);
+      });
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('fr')) { setLang('fr'); }
+  </script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelvetiaPrep — Schweizer VBV / AFA Prüfungstrainer</title>
+  <style>
+    :root {
+      --crimson: #D52B1E;
+      --slate: #1E293B;
+      --muted: #64748B;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--slate);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--crimson), #8F1D14);
+      color: #fff;
+      padding: 28px 20px;
+    }
+    .container { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
+    .lang-switch button {
+      border: 1px solid rgba(255,255,255,0.45);
+      background: rgba(255,255,255,0.14);
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active { background: #fff; color: var(--crimson); }
+    main { padding: 28px 0 48px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+    h1 { margin: 14px 0 6px; font-size: 1.9rem; line-height: 1.25; }
+    h2 { margin: 0 0 12px; font-size: 1.25rem; color: var(--slate); }
+    .pill {
+      display: inline-block;
+      background: rgba(213, 43, 30, 0.10);
+      color: var(--crimson);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-right: 6px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .feature {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      background: #fff;
+    }
+    .feature strong { display: block; margin-bottom: 6px; color: var(--crimson); }
+    .nav-links a {
+      display: inline-block;
+      margin: 6px 10px 0 0;
+      padding: 10px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      background: var(--crimson);
+      color: #fff;
+    }
+    .nav-links a.secondary {
+      background: #fff;
+      color: var(--slate);
+      border: 1px solid var(--border);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <div class="brand">HelvetiaPrep (CH)</div>
+        <div class="lang-switch">
+          <button id="btn-de" class="active" onclick="setLang('de')">Deutsch (CH)</button>
+          <button id="btn-fr" onclick="setLang('fr')">Français (CH)</button>
+        </div>
+      </div>
+      <div data-lang="de">
+        <h1>Prüfungsvorbereitung für Versicherungsvermittlerinnen &amp; -vermittler</h1>
+        <p>Zulassungsprüfung VBV, 2-Jahres-Rezertifizierung &amp; Live-Voice Fachgespräch Profil Leben — Rechtsstand 2026 &amp; 2027.</p>
+      </div>
+      <div data-lang="fr" class="hidden">
+        <h1>Préparation à l'examen d'intermédiaire en assurance (AFA)</h1>
+        <p>Examen d'admission AFA, recertification bisannuelle et entretien oral Live-Voice Profil Vie — État du droit 2026 &amp; 2027.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" data-lang="de">
+      <span class="pill">Rechtsstand 2026 / 2027</span>
+      <span class="pill">VAG • VVG • nDSG • GwG</span>
+      <h2>Umfang &amp; Funktionen</h2>
+      <div class="grid">
+        <div class="feature">
+          <strong>1'320+ Prüfungsfragen</strong>
+          Generelle Fähigkeiten, Nichtleben, Krankenzusatz (KZV) &amp; Rezertifizierung inkl. SM-2 Spaced Repetition.
+        </div>
+        <div class="feature">
+          <strong>60 Compliance-Radar-Karten</strong>
+          Prüfungsfallen zu Art. 45 VAG, Art. 2a/4–6/35a VVG, KVG/UVG-Koordination &amp; GwG-Sorgfaltspflichten.
+        </div>
+        <div class="feature">
+          <strong>Live-Voice AI-Prüfer (Leben)</strong>
+          10× 48h-Falldossiers mit 30-Min.-Echtzeit-Fachgespräch, VAG/VVG-Fallstrickprüfung &amp; 5D-Gutachten.
+        </div>
+      </div>
+      <div class="nav-links" style="margin-top: 20px;">
+        <a href="privacy.html">Datenschutzerklärung (nDSG)</a>
+        <a href="support.html" class="secondary">Technischer Support &amp; FAQ</a>
+      </div>
+    </section>
+
+    <section class="card hidden" data-lang="fr">
+      <span class="pill">État du droit 2026 / 2027</span>
+      <span class="pill">LSA • LCA • LPD • LBA</span>
+      <h2>Contenu &amp; fonctionnalités</h2>
+      <div class="grid">
+        <div class="feature">
+          <strong>1'320+ questions bilingues</strong>
+          Compétences générales, Non-vie, Maladie complémentaire et Recertification avec répétition espacée SM-2.
+        </div>
+        <div class="feature">
+          <strong>60 cartes Radar de conformité</strong>
+          Points critiques sur l'Art. 45 LSA, Art. 2a/4–6/35a LCA, coordination LAMal/LAA et obligations LBA.
+        </div>
+        <div class="feature">
+          <strong>Expert oral Live-Voice (Profil Vie)</strong>
+          10 dossiers 48h avec entretien oral IA de 30 minutes en temps réel et rapport d'évaluation 5 dimensions.
+        </div>
+      </div>
+      <div class="nav-links" style="margin-top: 20px;">
+        <a href="privacy.html">Politique de confidentialité (LPD)</a>
+        <a href="support.html" class="secondary">Support technique &amp; FAQ</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="de">
+        <h2>Unabhängigkeitshinweis</h2>
+        <p>HelvetiaPrep ist eine unabhängige Lern-App und steht in keiner offiziellen Verbindung zum Berufsbildungsverband der schweizerischen Versicherungswirtschaft (VBV / AFA) oder zur Eidgenössischen Finanzmarktaufsicht (FINMA). Gesetzestexte orientieren sich an den amtlichen Publikationen auf Fedlex (admin.ch).</p>
+      </div>
+      <div data-lang="fr" class="hidden">
+        <h2>Mention d'indépendance</h2>
+        <p>HelvetiaPrep est une application indépendante sans affiliation officielle avec l'Association pour la formation professionnelle en assurance (AFA / VBV) ni avec la FINMA. Les références légales s'appuient sur les textes officiels publiés sur Fedlex (admin.ch).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 HelvetiaPrep • <a href="privacy.html">Privacy / Datenschutz (nDSG)</a> • <a href="support.html">Support</a>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang === 'fr' ? 'fr-CH' : 'de-CH';
+      document.getElementById('btn-de').classList.toggle('active', lang === 'de');
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.querySelectorAll('[data-lang]').forEach(function(el) {
+        el.classList.toggle('hidden', el.getAttribute('data-lang') !== lang);
+      });
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('fr')) { setLang('fr'); }
+  </script>
+</body>
+</html>

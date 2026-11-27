@@ -1,0 +1,5 @@
+{
+  "voice_ws_url": "wss://your-backend.up.railway.app/ws/oral-exam",
+  "live_voice_enabled": true,
+  "min_app_version": "1.0.0"
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelvetiaPrep — Support &amp; FAQ</title>
+  <style>
+    :root { --crimson: #D52B1E; --slate: #1E293B; --muted: #64748B; --bg: #F8FAFC; --card: #FFFFFF; --border: #E2E8F0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--slate); line-height: 1.6; }
+    header { background: var(--slate); color: #fff; padding: 22px 20px; border-bottom: 4px solid var(--crimson); }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .topbar a { color: #fff; text-decoration: none; font-weight: 700; }
+    .lang-switch button { border: 1px solid rgba(255,255,255,0.45); background: transparent; color: #fff; padding: 6px 14px; border-radius: 999px; font-weight: 600; cursor: pointer; }
+    .lang-switch button.active { background: #fff; color: var(--slate); }
+    main { padding: 28px 0 48px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; margin-bottom: 16px; }
+    h1 { font-size: 1.65rem; margin: 10px 0 4px; }
+    h2 { font-size: 1.15rem; margin: 0 0 8px; color: var(--crimson); }
+    .hidden { display: none; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 20px; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <a href="index.html">&larr; HelvetiaPrep</a>
+      <div class="lang-switch">
+        <button id="btn-de" class="active" onclick="setLang('de')">Deutsch (CH)</button>
+        <button id="btn-fr" onclick="setLang('fr')">Français (CH)</button>
+      </div>
+    </div>
+    <div class="container">
+      <div data-lang="de">
+        <h1>Technischer Support &amp; Häufige Fragen</h1>
+        <div>Schnelle Hilfe rund um HelvetiaPrep (iOS / iPadOS)</div>
+      </div>
+      <div data-lang="fr" class="hidden">
+        <h1>Support technique &amp; Questions fréquentes</h1>
+        <div>Assistance rapide pour HelvetiaPrep (iOS / iPadOS)</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div data-lang="de">
+      <section class="card">
+        <h2>Wie stelle ich meine Käufe auf einem neuen iPhone wieder her?</h2>
+        <p>Öffnen Sie <strong>Einstellungen &rarr; Käufe &amp; Abos &rarr; Käufe wiederherstellen</strong> (mit derselben Apple ID angemeldet). Alle freigeschalteten Module (Einmalkäufe sowie aktive Sprint-Abos) werden sofort über Apple StoreKit 2 reaktiviert.</p>
+      </section>
+      <section class="card">
+        <h2>Was passiert beim Live-Voice AI-Prüfer bei Zugtunnel- oder Netzabbruch?</h2>
+        <p>Die Prüfungszeit pausiert automatisch während kurzer Unterbrüche (bis 180 Sekunden). Bricht eine Live-Session durch einen Serverfehler oder vor Ablauf von 2 Minuten (mit weniger als 2 Antworten) ab, wird das eingesetzte Session-Guthaben automatisch gutgeschrieben. Ohne Internetverbindung schaltet die App nahtlos auf den lokalen Offline-Sprachprüfer um.</p>
+      </section>
+      <section class="card">
+        <h2>Wie kündige ich den monatlichen Sprint-Pass?</h2>
+        <p>Öffnen Sie auf Ihrem iPhone <strong>Einstellungen (iOS) &rarr; Apple ID &rarr; Abonnements</strong> und wählen Sie HelvetiaPrep (Kündigung mindestens 24 Stunden vor Verlängerung). Einmalkauf-Module laufen nie als Abo.</p>
+      </section>
+      <section class="card">
+        <h2>Wie wechsle ich zwischen Deutsch (CH) und Français (CH)?</h2>
+        <p>Oben rechts im Training oder unter <strong>Einstellungen &rarr; Prüfungskonfiguration &rarr; Sprache</strong>. Gesetzestexte und Fachbegriffe (VAG/VVG vs. LSA/LCA) werden strikt getrennt in Schweizer Terminologie angezeigt.</p>
+      </section>
+      <section class="card">
+        <h2>Direkter Kontakt</h2>
+        <p>Bei technischen Fragen oder Fehlerberichten senden Sie bitte Ihre iOS-Version, App-Version und eine kurze Beschreibung an:<br>
+        <strong><a href="mailto:support@helvetiaprep.ch">support@helvetiaprep.ch</a></strong></p>
+      </section>
+    </div>
+
+    <div data-lang="fr" class="hidden">
+      <section class="card">
+        <h2>Comment restaurer mes achats sur un nouvel iPhone ?</h2>
+        <p>Ouvrez <strong>Réglages &rarr; Achats &amp; licences &rarr; Restaurer les achats</strong> en étant connecté au même identifiant Apple. Tous les modules débloqués ainsi que le Pass Sprint actif sont immédiatement restaurés via Apple StoreKit 2.</p>
+      </section>
+      <section class="card">
+        <h2>Que se passe-t-il si le réseau coupe pendant l'entretien oral Live-Voice ?</h2>
+        <p>Le chronomètre se met automatiquement en pause jusqu'à 180 secondes. Si la session échoue techniquement ou s'interrompt avant 2 minutes (moins de 2 réponses), votre crédit de session est remboursé automatiquement. Sans connexion, l'app bascule automatiquement vers l'expert vocal local hors ligne.</p>
+      </section>
+      <section class="card">
+        <h2>Comment résilier le Pass Sprint mensuel ?</h2>
+        <p>Sur votre iPhone, ouvrez <strong>Réglages iOS &rarr; Identifiant Apple &rarr; Abonnements</strong> et résiliez au moins 24 heures avant l'échéance. Les packs en achat unique ne créent aucun renouvellement.</p>
+      </section>
+      <section class="card">
+        <h2>Comment basculer entre Français (CH) et Deutsch (CH) ?</h2>
+        <p>Directement depuis l'écran d'entraînement ou dans <strong>Réglages &rarr; Configuration d'examen &rarr; Langue</strong>. Les références juridiques (LSA/LCA vs VAG/VVG) restent strictement isolées par langue.</p>
+      </section>
+      <section class="card">
+        <h2>Contact direct</h2>
+        <p>Pour toute assistance ou signalement d'erreur, écrivez-nous en précisant votre modèle d'iPhone et version iOS à :<br>
+        <strong><a href="mailto:support@helvetiaprep.ch">support@helvetiaprep.ch</a></strong></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 HelvetiaPrep • <a href="index.html">Home</a> • <a href="privacy.html">Privacy / Datenschutz (nDSG)</a>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang === 'fr' ? 'fr-CH' : 'de-CH';
+      document.getElementById('btn-de').classList.toggle('active', lang === 'de');
+      document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+      document.querySelectorAll('[data-lang]').forEach(function(el) {
+        el.classList.toggle('hidden', el.getAttribute('data-lang') !== lang);
+      });
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('fr')) { setLang('fr'); }
+  </script>
+</body>
+</html>
